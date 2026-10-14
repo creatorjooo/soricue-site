@@ -4,6 +4,15 @@
         <title>SoriCue</title>
         <item>
             <title>1.0.4</title>
+            <pubDate>Wed, 14 Oct 2026 09:27:43 +0900</pubDate>
+            <link>https://soricue.com</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://soricue.com/downloads/SoriCue-Sparkle-1.0.4-7.zip" length="44095814" type="application/octet-stream" sparkle:edSignature="evFVyGfKq+vpVCgh/PfqQqUweXXk0ErlCxU9J1s/Yj83jRUVGZwRMoNVQ8+5dCVEo3XHzXmp3vvSzS7hxoJNAg=="/>
+        </item>
+        <item>
+            <title>1.0.4</title>
             <pubDate>Fri, 31 Jul 2026 15:19:16 +0900</pubDate>
             <link>https://soricue.com</link>
             <sparkle:version>5</sparkle:version>
