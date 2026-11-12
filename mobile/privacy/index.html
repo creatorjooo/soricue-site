@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>소리큐 메모 개인정보처리방침 · SoriCue Mobile Privacy</title>
+  <meta name="description" content="소리큐 iPhone·iPad 앱의 기기 내 처리, 선택한 외부 서비스, 보관·삭제 및 개인정보 문의 안내.">
+  <link rel="canonical" href="https://soricue.com/mobile/privacy/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../mobile.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../support/">소리큐 메모<small>iPhone · iPad</small></a>
+    <nav aria-label="모바일 안내"><a href="../support/">고객지원</a><a href="./" aria-current="page">개인정보</a><a href="#english" lang="en">English</a></nav>
+  </header>
+  <main id="main">
+    <p class="eyebrow">SORICUE MOBILE PRIVACY</p>
+    <h1>개인정보처리방침</h1>
+    <p class="lead">기본 녹음과 메모는 기기에서 처리합니다. 외부 기능을 직접 연결하고 선택하면 그 기능에 필요한 정보가 전달됩니다.</p>
+    <p class="meta">최종 업데이트: <time datetime="2026-11-12">2026년 11월 12일</time><br>적용 대상: 소리큐 메모 iPhone·iPad 앱 1.0</p>
+    <nav class="contents" aria-label="본문 목차"><a href="#local">기기 내 처리</a><a href="#optional">선택 기능</a><a href="#delete">보관과 삭제</a><a href="#contact">문의</a></nav>
+    <section id="local">
+      <h2>1. 기기에 저장하고 처리하는 정보</h2>
+      <p>앱은 메모의 글, 원본 녹음, 메모에 붙인 정보와 직접 등록한 장소를 기기에 저장합니다. 위치 권한을 허용한 경우 녹음 당시 위치와 장소 알림에 필요한 위치를 사용합니다. 마이크·음성 인식·위치·알림 등의 권한은 관련 기능에 필요하며 기기 설정에서 변경할 수 있습니다.</p>
+      <p>새 설치의 기본 음성 인식은 Apple 기기 내 처리입니다. 준비된 언어 자료로 음성을 인식하며 외부 음성 인식 서버로 자동 전송하지 않습니다. 처음 자료 준비와 업데이트에는 Apple 연결이 필요할 수 있습니다. Apple이 관리하는 자료는 다른 앱과 공유될 수 있으며 준비 취소나 앱 삭제 뒤에도 남을 수 있습니다.</p>
+      <p>Local Whisper와 Gemma 등 기기 내 모델을 선택하면 다운로드한 모델로 지원 기능을 처리합니다. 모델을 받을 때 Hugging Face 등 파일 제공 서버에 접속합니다. 이 다운로드는 메모나 녹음 업로드를 뜻하지 않습니다. 연결 서버에는 IP 주소 등 통신에 필요한 정보가 전달될 수 있습니다.</p>
+      <p>앱과 키보드 확장은 음성 요청과 결과를 기기 안에서 공유합니다. 입력 대상 확인을 위해 현재 입력창 주변 글과 선택 영역을 기기에서 확인할 수 있습니다. 일반 키보드 입력을 계속 수집해 서버로 전송하는 기능은 없습니다.</p>
+    </section>
+    <section id="optional">
+      <h2>2. 직접 선택하는 외부 기능</h2>
+      <p>기본 메모에 외부 AI 계정은 필요하지 않습니다. 외부 AI 전송 허용은 새 설치에서 꺼져 있습니다. API 키 입력과 전송 동의는 별개이며, 설정의 ‘개인정보와 데이터 처리’에서 서비스별 허용을 바꿀 수 있습니다.</p>
+      <ul>
+        <li><strong>Groq 음성 변환:</strong> 해당 전송을 허용하고 Groq를 선택하거나 Groq가 사용 가능한 자동 방식을 선택하면, 녹음과 인식 요청 정보를 Groq에 전달합니다.</li>
+        <li><strong>Groq·Jev 장소 판단:</strong> 해당 전송을 허용하고 서비스를 선택하면 메모의 글과 판단에 필요한 등록 장소 이름·별칭·식별 정보를 전달합니다. 이 판단 요청에 정확한 좌표와 원본 녹음을 넣지 않습니다.</li>
+        <li><strong>공유 Jev:</strong> 초대 코드로 연결하고 공유 서버를 통한 전송까지 허용하면 소리큐 공유 서버가 판단 요청을 Jev로 전달합니다. 공유 기능은 초대 코드 해시, 관리 이름, 만료·취소 상태와 사용 횟수를 관리합니다. 앱 구매만으로 공유 서비스 이용이 보장되지는 않습니다. 연결한 서버의 운영 로그와 Jev 처리 조건도 적용됩니다.</li>
+        <li><strong>Google Tasks·Calendar:</strong> Google 연결을 승인하고 전송·일정 생성을 실행하면 메모에서 선택한 글, 할 일 또는 일정 정보가 Google 계정에 저장됩니다. Tasks 보내기는 원본 녹음과 메모 좌표를 전송하지 않습니다. 기기 캘린더에 생성한 일정은 사용자가 설정한 캘린더 계정의 동기화 설정을 따릅니다.</li>
+        <li><strong>장소 검색·지도·공유:</strong> 외부 장소 검색에는 검색어와 검색에 필요한 정보가 지도·검색 제공자에게 전달됩니다. 글·녹음·진단 파일을 공유하면 사용자가 고른 앱이나 수신자가 해당 정보를 받습니다.</li>
+      </ul>
+      <p>외부 서비스는 사용자의 계정과 해당 제공자의 정책에 따라 정보를 처리합니다. 소리큐는 모든 제공자의 즉시 삭제나 동일한 보관 기간을 보장하지 않습니다. <a href="https://console.groq.com/docs/your-data">Groq 데이터 처리 안내</a>, <a href="https://typesafe.ai/">Jev 제공자 TypeSafe AI</a>, <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://huggingface.co/privacy">Hugging Face 개인정보처리방침</a>을 확인할 수 있습니다.</p>
+    </section>
+    <section id="delete">
+      <h2>3. 보관, 연결 해제와 삭제</h2>
+      <p>메모와 녹음은 기기에 보관됩니다. 메모를 삭제하면 해당 메모가 소유한 녹음도 함께 삭제하며, 다른 메모가 참조하는 파일은 보호합니다. 다른 앱 입력에 사용한 보관 녹음은 해당 기록 화면에서 관리합니다. 기기 백업에 포함되는 자료는 iPhone·iPad 백업 설정을 따릅니다. 앱을 삭제하기 전에 필요한 자료를 내보내거나 백업해 주세요.</p>
+      <p>API 키와 Google 연결 토큰은 Keychain에 보관합니다. 설정에서 API 키를 삭제하거나 Google 연결을 해제할 수 있습니다. 외부 전송 허용을 끄면 이후 해당 요청의 전송을 막습니다. 이미 외부 서비스에 보낸 정보는 연결 해제만으로 삭제되지 않으며, Google에 생성한 항목도 Google에서 별도로 삭제해야 합니다.</p>
+      <p>Gemma 모델 파일은 앱의 기기 백업에서 제외하며 모델 설정에서 삭제할 수 있습니다. 모델과 메모 원문·생성된 요약은 별도로 관리합니다.</p>
+      <h2>4. 작동 기록과 고객지원</h2>
+      <p>액션 버튼 작동 기록에는 요청 시간, 상태, 오류 종류와 마이크 상태가 포함됩니다. 이 기록에는 메모 본문, 원본 음성, API 키를 넣지 않으며 최대 256KB·최근 14일 범위로 제한합니다. 사용자가 직접 내보내고 공유할 수 있습니다.</p>
+      <p>이메일로 문의하면 보낸 이메일 주소, 문의 내용과 직접 첨부한 자료를 답변과 문제 해결에 사용합니다. 필요하지 않은 민감 정보는 보내지 마세요. 문의 자료의 삭제 요청도 아래 연락처로 보낼 수 있습니다. 기본 기기 내 메모는 운영자가 원격으로 열람하거나 삭제할 수 없으므로 기기에서 관리해야 합니다.</p>
+      <h2>5. 결제와 웹사이트</h2>
+      <p>앱 구매·재다운로드·환불은 Apple의 App Store 절차를 따릅니다. 앱은 카드번호를 입력받거나 저장하지 않습니다. 외부 AI 서비스를 직접 이용하는 경우 해당 서비스의 요금과 조건이 별도로 적용됩니다.</p>
+      <p>이 안내 페이지에는 광고·분석 추적 스크립트와 입력 폼을 넣지 않았습니다. 페이지를 제공하는 호스팅 서비스는 보안·통신 운영에 필요한 접속 정보를 처리할 수 있습니다. 링크를 눌러 방문한 외부 사이트에는 해당 사이트의 정책이 적용됩니다.</p>
+    </section>
+    <section class="contact" id="contact">
+      <h2>6. 개인정보 문의</h2>
+      <p>소리큐 메모 운영자에게 개인정보 처리, 지원 자료 삭제 또는 이 안내에 관한 문의를 보낼 수 있습니다.</p>
+      <a class="button" href="mailto:creator.jooo@gmail.com?subject=SoriCue%20Mobile%20Privacy">개인정보 문의</a>
+      <p><a href="mailto:creator.jooo@gmail.com">CREATOR.JOOO@GMAIL.COM</a></p>
+      <p class="meta">이 안내가 바뀌면 이 페이지의 내용과 업데이트 날짜를 변경합니다.</p>
+    </section>
+    <section class="english" id="english" lang="en">
+      <h2>Privacy policy · English</h2>
+      <p class="meta">Updated November 12, 2026. Applies to SoriCue Mobile 1.0 for iPhone and iPad.</p>
+      <h3>On-device data</h3>
+      <p>The app stores memo text, original audio, memo metadata and registered places on your device. With permission, it uses recording location and location needed for place reminders. You can manage permissions in device settings. The default for new installations is Apple on-device speech recognition; audio is not automatically sent to a cloud recognizer. Initial language assets and updates may require an Apple download. These system-managed assets can be shared with other apps and may remain after cancellation or app removal.</p>
+      <p>Supported local models, including Local Whisper and Gemma, process data on the device. Model downloads connect to providers such as Hugging Face and expose network information such as IP addresses, but do not upload your memos or recordings. The keyboard and app share voice requests and results locally. Nearby text and selection may be checked locally to confirm an insertion target. Ordinary typing is not continuously uploaded to a server.</p>
+      <h3>Optional external services</h3>
+      <p>External AI consent is off for new installations; entering a key does not grant consent. If you enable the relevant consent and choose Groq, or an automatic mode that uses available Groq, audio and recognition request information go to Groq. Optional Groq or Jev place classification sends memo text and relevant registered place names, aliases and identifiers, excluding exact coordinates and original audio from that classification request.</p>
+      <p>Invitation-based shared Jev requires additional relay consent. The configured SoriCue server forwards classification requests to Jev and manages invitation hashes, administrative labels, expiry, revocation and usage counters. An app purchase does not guarantee access to this service. Server operational logs and Jev’s processing terms also apply.</p>
+      <p>After Google authorization, explicitly sending a task or creating an event transfers the selected text and task/event details to Google. Sending to Tasks excludes original audio and memo coordinates. Device calendar events follow the selected calendar account’s sync settings. External place searches send search queries and necessary request information to map/search providers. Exported data goes to the app or recipient you choose.</p>
+      <p>Third-party retention and deletion follow your account settings and the provider’s policies. We do not promise immediate deletion by every provider. See <a href="https://console.groq.com/docs/your-data">Groq</a>, <a href="https://typesafe.ai/">TypeSafe AI (Jev)</a>, <a href="https://policies.google.com/privacy">Google</a> and <a href="https://huggingface.co/privacy">Hugging Face</a>.</p>
+      <h3>Storage, deletion and support</h3>
+      <p>Deleting a memo also deletes its owned audio while protecting files referenced by other memos. Retained recordings for dictation in other apps are managed separately. Device backups follow your backup settings. Export or back up important material before deleting the app. API keys and Google tokens are kept in Keychain; remove keys or disconnect Google in settings. Revoking consent stops future requests but does not delete previously sent data. Delete Google items in Google. Gemma models are excluded from the app’s device backup and can be removed in model settings; generated summaries and source memos are separate.</p>
+      <p>Local Action Button diagnostics record times, states, error categories and microphone state, excluding memo text, audio and API keys. They are limited to 256KB and 14 days and are shared only when you choose to export them. Support email addresses, message contents and attachments are used to respond and troubleshoot. Contact us to request deletion of support materials. The operator cannot remotely access or delete your local memos.</p>
+      <p>Apple handles app purchases, redownloads and refund requests. The app does not collect card numbers. Optional providers may charge separately. These information pages use no advertising or analytics scripts or input forms; hosting providers may process access information for network operations and security. External links follow the destination’s policy.</p>
+      <p><strong>Privacy contact:</strong> SoriCue Mobile operator, <a href="mailto:creator.jooo@gmail.com">CREATOR.JOOO@GMAIL.COM</a>. Policy changes will be reflected here with an updated date.</p>
+    </section>
+  </main>
+  <footer><span>소리큐 메모 · SoriCue Mobile</span><a href="../support/">고객지원 / Support</a><a href="/privacy/">Mac 앱 개인정보처리방침</a></footer>
+</div>
+</body>
+</html>
